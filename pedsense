@@ -1,11 +1,14 @@
 {
-  "latest": "1.0.1",
+  "latest": "1.0.3",
   "changelog": {
     "1.0.0": {
       "description": "Initial release of the resource"
     },
     "1.0.1": {
       "description": "Fixed issues with peds spawning in the air, client-side peds being visible to all players, and the ped menu incorrectly changing outfits for regular players."
+    },
+    "1.0.3": {
+      "description": "Big quality-of-life update. New Outfits, Faces and Editor tabs in the menu: click a saved outfit or face to try it on instantly (switches to the right gender automatically), and bulk-edit selected outfits/faces (add a name prefix or suffix, replace the picture). Routes no longer need a start point, can walk or teleport the NPC to the start, and human routes can now use a saved face and outfit like Stationary NPCs. Route talk steps always play their voice line instead of being skipped by the ambient voice limits, and voice files no longer get stuck in cache after you change them. Image fields now accept Ctrl+V pasting of images or image links, and the file picker no longer opens twice. Added a full set of client and server exports (GetStationaryPed(s), IsPedsensePed, GetPedData, GetSpawnedPeds, DeletePed, RegisterTargetFunction, RegisterRouteFunction, OpenMenu/CloseMenu, plus server GetStationary, SaveStationary, DeleteStationary, GetOutfits, GetFaces, GetRoutes, GetVoices, GetSettings and more), and PedSense now ships with a SKILL.md so Claude can write PedSense code for you. New documentation at docs.pimzu.com."
     }
   }
 }

@@ -41,6 +41,54 @@
         "how to use a feature",
         "general setup questions"
       ]
+    },
+    "pedsense": {
+      "name": "PedSense",
+      "docs": "https://docs.pimzu.com/fivem/pedsense/overview",
+      "summary": "PedSense is a FiveM NPC management system for creating realistic, interactive and persistent NPCs from an in-game menu, without writing Lua. It requires pimzu-bridge, which must start before PedSense, and has full client and server exports plus a bundled SKILL.md for writing code with Claude.",
+      "features": [
+        "Place persistent Stationary NPCs with an outfit, face, emote, 3D text, map blip, target options and voice",
+        "Build walking routes with points, waits, emotes, weapons, voice lines, events and functions",
+        "Save a library of outfits and faces for male and female freemode peds and try them on with one click",
+        "Bulk-edit saved outfits and faces",
+        "Play custom mp3 voice packs positionally on any ped",
+        "Control everything from code with client and server exports"
+      ],
+      "docs_topics": [
+        "installation",
+        "settings",
+        "permissions",
+        "menu usage",
+        "stationary NPCs",
+        "routes",
+        "outfits and faces",
+        "voices",
+        "client exports",
+        "server exports",
+        "events",
+        "writing code with Claude"
+      ],
+      "ticket_worthy": [
+        "customer did not receive files or access after purchase",
+        "menu does not open",
+        "NPCs do not spawn or are invisible",
+        "routes do not run or NPCs get stuck",
+        "voice lines do not play",
+        "outfits or faces are not saving",
+        "resource throws errors",
+        "feature not working as intended",
+        "bug after update"
+      ],
+      "docs_first": [
+        "how to install",
+        "how to set permissions",
+        "how to change command or keybind",
+        "how to add voices",
+        "how to create a route",
+        "how to place a stationary NPC",
+        "how to use an export",
+        "general setup questions"
+      ]
     }
   }
 }
