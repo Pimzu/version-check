@@ -11,7 +11,7 @@
       "description": "Small ui fixes and script loading delays."
     },
     "1.0.3": {
-      "description": "Big quality-of-life update. New Outfits, Faces & Editor tabs: try on saved looks in one click and bulk-edit them. Smarter routes, voice and image-paste fixes, and full client/server exports. Full details at docs.pimzu.com."
+      "description": "New Outfits & Faces editor with one-click try-on and bulk edits, smarter routes, and voice/image fixes. Full details at docs.pimzu.com."
     }
   }
 }
