@@ -8,7 +8,7 @@
       "description": "Fixed issues with peds spawning in the air, client-side peds being visible to all players, and the ped menu incorrectly changing outfits for regular players."
     },
    "1.0.2": {
-      "description": "Small ui fixes and loading errors."
+      "description": "Small ui fixes and script loading delays."
     },
     "1.0.3": {
       "description": "Big quality-of-life update. New Outfits, Faces & Editor tabs: try on saved looks in one click and bulk-edit them. Smarter routes, voice and image-paste fixes, and full client/server exports. Full details at docs.pimzu.com."
